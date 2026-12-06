@@ -683,6 +683,13 @@ main {
   border-radius: 5px;
 }
 
+.text__error {
+  display: block;
+  margin-top: 6px;
+  color: #ff4d4d;
+  font-size: 12px;
+}
+
 .text__description {
   width: 450px;
   height: 100px;
